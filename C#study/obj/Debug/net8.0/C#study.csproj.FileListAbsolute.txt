@@ -1,0 +1,14 @@
+D:\ㄴㅇㅇ\C#study\C#study\bin\Debug\net8.0\C#study.exe
+D:\ㄴㅇㅇ\C#study\C#study\bin\Debug\net8.0\C#study.deps.json
+D:\ㄴㅇㅇ\C#study\C#study\bin\Debug\net8.0\C#study.runtimeconfig.json
+D:\ㄴㅇㅇ\C#study\C#study\bin\Debug\net8.0\C#study.dll
+D:\ㄴㅇㅇ\C#study\C#study\bin\Debug\net8.0\C#study.pdb
+D:\ㄴㅇㅇ\C#study\C#study\obj\Debug\net8.0\C#study.GeneratedMSBuildEditorConfig.editorconfig
+D:\ㄴㅇㅇ\C#study\C#study\obj\Debug\net8.0\C#study.AssemblyInfoInputs.cache
+D:\ㄴㅇㅇ\C#study\C#study\obj\Debug\net8.0\C#study.AssemblyInfo.cs
+D:\ㄴㅇㅇ\C#study\C#study\obj\Debug\net8.0\C#study.csproj.CoreCompileInputs.cache
+D:\ㄴㅇㅇ\C#study\C#study\obj\Debug\net8.0\C#study.dll
+D:\ㄴㅇㅇ\C#study\C#study\obj\Debug\net8.0\refint\C#study.dll
+D:\ㄴㅇㅇ\C#study\C#study\obj\Debug\net8.0\C#study.pdb
+D:\ㄴㅇㅇ\C#study\C#study\obj\Debug\net8.0\C#study.genruntimeconfig.cache
+D:\ㄴㅇㅇ\C#study\C#study\obj\Debug\net8.0\ref\C#study.dll
